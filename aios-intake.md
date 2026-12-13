@@ -25,11 +25,17 @@ ICP: Dentists and local businesses in Wichita (and similar local markets) that n
 An email, a LinkedIn post, a DM, a doc — anything that sounds like you when you're not trying. **Paste verbatim.** Do not type these mid-conversation with Claude — chat-shaped samples are worse than no samples (voice contamination).
 
 ```
-[Sample 1 — paste raw]
+[Sample 1 — LinkedIn post, pasted raw]
+
+As I wrap up an amazing summer internship as a Product Analyst at Flint Hills Resources, I'm thrilled to announce that I have accepted a full-time position as a Product Analyst starting in January 2026.
+
+Huge thanks to Bret Kotrba and Mia Pipkin for their guidance and support throughout this summer.
+
+Now I'm looking forward to finishing out my MIS degree at Oklahoma State and preparing for this next chapter.
 ```
 
 ```
-[Sample 2 — paste raw]
+[Sample 2 — not provided yet]
 ```
 
 ---
@@ -39,11 +45,9 @@ An email, a LinkedIn post, a DM, a doc — anything that sounds like you when yo
 Quarterly priorities. Not yearly aspirations. Things that, if not done by July, would make you say "I wasted Q2."
 
 ```
-1. Begin outreaching to potential clients, and don't stop until I have my first real client and real work.
-2. Earn real money from working on this side hustle.
+1. Begin outreaching to potential clients: send 50 outreach messages by end of January. Keep going until I have my first real client and real work.
+2. Earn at least $500 from the side hustle by the end of the 90 days.
 3. Learn along the way: the best ways to outreach, the best ways to automate it, and how to make the side hustle easier and the product better.
-
-<!-- Pending: Priority 1 and 2 need a number and a deadline. -->
 ```
 
 ---

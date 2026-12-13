@@ -39,9 +39,11 @@ An email, a LinkedIn post, a DM, a doc — anything that sounds like you when yo
 Quarterly priorities. Not yearly aspirations. Things that, if not done by July, would make you say "I wasted Q2."
 
 ```
-1. [Priority 1]
-2. [Priority 2]
-3. [Priority 3]
+1. Begin outreaching to potential clients, and don't stop until I have my first real client and real work.
+2. Earn real money from working on this side hustle.
+3. Learn along the way: the best ways to outreach, the best ways to automate it, and how to make the side hustle easier and the product better.
+
+<!-- Pending: Priority 1 and 2 need a number and a deadline. -->
 ```
 
 ---
@@ -51,7 +53,7 @@ Quarterly priorities. Not yearly aspirations. Things that, if not done by July, 
 Multiple answers OK. Stripe? Skool? GoHighLevel? QuickBooks? A spreadsheet?
 
 ```
-[Your answer here]
+No revenue yet. When revenue starts, it will land in Stripe.
 ```
 
 ---
@@ -61,7 +63,7 @@ Multiple answers OK. Stripe? Skool? GoHighLevel? QuickBooks? A spreadsheet?
 Email (which one — Gmail / Outlook)? Slack? Teams? DMs (Skool / Discord / iMessage)? Phone?
 
 ```
-[Your answer here]
+Gmail.
 ```
 
 ---
@@ -71,7 +73,7 @@ Email (which one — Gmail / Outlook)? Slack? Teams? DMs (Skool / Discord / iMes
 Granola? Otter? Fireflies? Google Drive? Notion? Dropbox? A folder on your desktop you keep meaning to organize?
 
 ```
-[Your answer here]
+Documents folder / Google Drive.
 ```
 
 ---
@@ -81,7 +83,9 @@ Granola? Otter? Fireflies? Google Drive? Notion? Dropbox? A folder on your deskt
 The single biggest time-suck or recurring drudgery. Plus where tasks/projects live (ClickUp / Asana / Linear / Notion / a notebook).
 
 ```
-[Your answer here]
+Biggest time-sink: distractions. I don't dedicate enough time to this work, and I get distracted easily and lose motivation and discipline.
+
+Tasks: currently tracked in a custom webpage I built. Open to suggestions for a free task tracker.
 ```
 
 ---

@@ -12,6 +12,16 @@ Samples below were pasted raw by Gavin. Match this register when drafting. Don't
 >
 > Now I'm looking forward to finishing out my MIS degree at Oklahoma State and preparing for this next chapter.
 
-## Sample 2: pending
+## Sample 2: client email
 
-Not provided yet.
+> Hi Dr. Smith,
+>
+> Here is a quick slide deck I made detailing some of the next steps if we want to take your inventory manager model to the next level. Let me know what you think. It's very high level and also AI generated, so let me know your thoughts.
+>
+> Looking forward to working with you.
+>
+> Sincerely,
+>
+> Gavin Bhargava
+
+**Register notes:** Warm, short, and direct. Discloses AI use plainly. Uses "Hi" and "Looking forward" rather than heavy formality. Pairs well with Sample 1 for local-business outreach.

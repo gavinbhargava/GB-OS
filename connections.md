@@ -8,7 +8,7 @@ Registry of every system your AIOS can reach. Filled by `/onboard` from Q4-Q7 an
 | 2 | Customer interactions | Gmail | not yet connected | — | — |
 | 3 | Calendar | Google Calendar (inferred from Gmail) | not yet connected | — | — |
 | 4 | Communication | Gmail | not yet connected | — | — |
-| 5 | Project / task tracking | Custom webpage (self-built); free tracker TBD | not yet connected | — | — |
+| 5 | Project / task tracking | Custom webpage (self-built); recommended switch: Trello free (pending choice) | not yet connected | — | — |
 | 6 | Meeting intelligence | None mentioned | not yet connected | — | — |
 | 7 | Knowledge / files | Google Drive / Documents folder | not yet connected | — | — |
 

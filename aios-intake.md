@@ -11,7 +11,11 @@ This is the source-of-truth file for your AIOS. Fill it in by typing, voice-past
 Identity, offer, ICP. One paragraph each is fine.
 
 ```
-[Your answer here]
+Identity: Gavin Bhargava. Product Analyst at an oil and gas company (full-time day job). AI building is an after-hours hobby and side business.
+
+Offer: Website design and AI design for local businesses. First client is my dad's dental practice in Wichita: I redesigned his website and added an AI chat bot to the interface. I also build websites and automations for friends' new businesses to help them work more efficiently.
+
+ICP: Dentists and local businesses in Wichita (and similar local markets) that need a better website, an AI assistant on their site, or automations to run more efficiently.
 ```
 
 ---
